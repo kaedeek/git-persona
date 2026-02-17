@@ -58,7 +58,7 @@ pip install git-persona
 ### 方法2: ソースから実行
 
 ```
-git clone https://github.com/yourname/git-persona.git
+git clone https://github.com/morihoumatu/git-persona.git
 cd git-persona
 pip install -r requirements.txt
 python main.py
